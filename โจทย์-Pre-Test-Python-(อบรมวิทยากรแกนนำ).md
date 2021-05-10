@@ -4,7 +4,7 @@
 
 02 แปลงค่าเงินเยน
 * https://github.com/krujeen/python/issues/2
-* https://elabsheet.org/elab/taskpads/workon/7env543bsa/u1vau6tq21/
+* https://elabsheet.org/elab/taskpads/workon/7env543bsa/u1vau6tq21/  _(ไม่ครบทุกกรณี)_
 
 03 จงหา ห.ร.ม.ของเลขจำนวนเต็มบวก 2 จำนวน
 * https://github.com/krujeen/python/issues/3
