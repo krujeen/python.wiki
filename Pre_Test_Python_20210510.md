@@ -25,3 +25,12 @@
 07 สามเหลี่ยมมุมฉาก
 * https://github.com/krujeen/python/issues/7
 * https://elabsheet.org/elab/taskpads/workon/0erhj6j05r/8h4icj6oi7/
+
+08 จุดในวงกลม
+* https://github.com/krujeen/python/issues/8
+
+09 นับสระในข้อความ(ภาษาอังกฤษ)
+* https://github.com/krujeen/python/issues/9
+
+10 แฟกทอเรียล
+* https://github.com/krujeen/python/issues/10
